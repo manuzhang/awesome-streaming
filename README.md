@@ -54,6 +54,7 @@ A curated list of awesome [streaming (stream processing)](http://radar.oreilly.c
 - [mupd8 (Muppet)](https://github.com/walmartlabs/mupd8) <sub>![Archived][archived-badge]</sub> <sub>![Scala/Java][language-scala-java]</sub> - MapReduce-style framework for processing fast-moving data streams.
 - [NATS Streaming](https://github.com/nats-io/nats-streaming-server) <sub>![Archived][archived-badge]</sub> <sub>![Go][language-go]</sub> - Deprecated disk-backed messaging system superseded by NATS JetStream.
 - [NebulaStream](https://github.com/nebulastream/nebulastream) <sub>![C++][language-cpp]</sub> - Data management system for cloud-edge-sensor environments.
+- [NET](https://github.com/ai-2070/net) <sub>![Rust][language-rust]</sub> - Brokerless, end-to-end encrypted mesh for event streams, typed RPC and durable logs where every node is an equal peer, with TypeScript, Python, Go and C SDKs.
 - [NSQ](https://github.com/nsqio/nsq) <sub>![Go][language-go]</sub> - Real-time distributed messaging platform designed to operate at scale.
 - [Numaflow](https://github.com/numaproj/numaflow) <sub>![Rust/Go/TypeScript][language-rust-go-typescript]</sub> - Kubernetes-native, language-agnostic platform for scalable event-driven applications.
 - [Onyx](https://github.com/onyx-platform/onyx) <sub>![Archived][archived-badge]</sub> <sub>![Clojure][language-clojure]</sub> - Distributed, masterless, fault-tolerant data processing platform.
