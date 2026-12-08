@@ -128,6 +128,7 @@ A curated list of awesome [streaming (stream processing)](http://radar.oreilly.c
 - [Bruin](https://github.com/bruin-data/bruin) <sub>![Go][language-go]</sub> - End-to-end data pipeline tool combining ingestion, SQL and Python transformations, and data quality checks.
 - [Camus](https://github.com/LinkedInAttic/camus) <sub>![Archived][archived-badge]</sub> <sub>![Java][language-java]</sub> - LinkedIn's retired, previous-generation Kafka-to-HDFS pipeline.
 - [CocoIndex](https://github.com/cocoindex-io/cocoindex) <sub>![Rust/Python][language-rust-python]</sub> - Incremental data transformation engine for continuously updated AI and agent workloads.
+- [Contrast Flow](https://github.com/contrastdata/flow) <sub>![Rust][language-rust]</sub> - Realtime Postgres to Apache Iceberg replication in one Rust binary. Sub-second latency, no Kafka.
 - [Databus](https://github.com/linkedin/databus) <sub>![Archived][archived-badge]</sub> <sub>![Java][language-java]</sub> - LinkedIn source-agnostic distributed change data capture system.
 - [faucet-stream](https://github.com/faucet-hq/faucet-stream) <sub>![Rust][language-rust]</sub> - Config-driven platform and embeddable library for ETL, CDC, and streaming data movement.
 - [Filament](https://github.com/galaxy-io/filament) <sub>![Go][language-go]</sub> - Data replication engine that moves data between databases, SaaS APIs, streams and object storage with full and incremental sync.
