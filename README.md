@@ -97,6 +97,7 @@ A curated list of awesome [streaming (stream processing)](http://radar.oreilly.c
 - [DataSketches](https://github.com/apache/datasketches-java) <sub>![Java][language-java]</sub> - Apache library of stochastic streaming algorithms known as sketches.
 - [FastStream](https://github.com/ag2ai/faststream) <sub>![Python][language-python]</sub> - Asynchronous framework for building event-driven applications with Kafka, RabbitMQ, NATS, Redis, and MQTT.
 - [Faust](https://github.com/robinhood/faust) <sub>![Archived][archived-badge]</sub> <sub>![Python][language-python]</sub> - Deprecated Python stream processing library inspired by Kafka Streams.
+- [fetch-sse-kit](https://github.com/vovanmix-oss/fetch-sse-kit) <sub>![TypeScript][language-typescript]</sub> - Zero-dependency TypeScript universal POST/GET fetch Server-Sent Events (SSE) and MCP Streamable-HTTP client with Last-Event-ID resumability and instant AbortController cancellation.
 - [FS2](https://github.com/typelevel/fs2) <sub>![Scala][language-scala]</sub> - Compositional streaming I/O library for Scala.
 - [Jubatus](https://github.com/jubatus/jubatus) <sub>![Archived][archived-badge]</sub> <sub>![C++][language-cpp]</sub> - Distributed processing framework and library for online machine learning.
 - [Kzmlabs StateFun Actors](https://github.com/kzmlabs/flink-statefun) <sub>![Java][language-java]</sub> - Stateful actors on Apache Flink 2.x with durable per-key state, exactly-once messaging, and Kafka and Kinesis I/O.
